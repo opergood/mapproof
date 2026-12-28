@@ -1,7 +1,7 @@
 {
   "note": "외부판 가장 새 판 번호와 설치 파일 주소. 새 판을 올릴 때 version · size · sha256 을 바꾸고, 설치 파일을 저장소에 올립니다 (size · sha256 은 0.10.52 부터 받은 파일을 확인하는 데 씀 — 옛 판은 무시).",
-  "version": "0.10.108",
+  "version": "0.10.109",
   "url": "https://github.com/opergood/mapproof/raw/main/GeoFix_setup_latest.exe",
-  "size": 34247808,
-  "sha256": "473bd44612aff33eed6d93387c03a282fca246b3fde4334b275635e3a3304759"
+  "size": 31361477,
+  "sha256": "44c56c0ad5dae36c3c3c59921e0bcb1613cda621880354443b15eb1a626dc004"
 }
